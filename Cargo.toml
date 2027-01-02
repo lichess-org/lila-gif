@@ -15,7 +15,7 @@ tokio = { version = "1", features = ["full"] }
 rusttype = "0.9"
 serde = { version = "1", features = ["derive"] }
 strum = { version = "0.28", features = ["derive"] }
-shakmaty = "0.30"
+shakmaty = "0.31"
 serde_with = "3"
 ndarray = "0.17"
 bytes = "1"
@@ -23,7 +23,7 @@ arrayvec = { version = "0.7", features = ["serde"] }
 clap = { version = "4", features = ["derive", "deprecated", "env"] }
 gift = "0.13"
 futures = "0.3"
-tikv-jemallocator = { version = "0.7", features = ["unprefixed_malloc_on_supported_platforms"] }
+tikv-jemallocator = { version = "0.8", features = ["unprefixed_malloc_on_supported_platforms"] }
 listenfd = "1"
 
 [profile.release]
